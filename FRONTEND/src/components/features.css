@@ -1,0 +1,7 @@
+.features { padding: 80px 0; text-align: center; }
+.features h2 { font-size: 2rem; color: var(--dark); margin-bottom: 40px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.card { padding: 28px; border: 1px solid #e2e8f0; border-radius: 12px; transition: transform .2s; }
+.card:hover { transform: translateY(-4px); }
+.icon { font-size: 2rem; }
+.card h3 { margin: 12px 0 6px; color: var(--dark); }

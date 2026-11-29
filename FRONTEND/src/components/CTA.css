@@ -1,0 +1,4 @@
+.cta { background: var(--dark); color: #fff; padding: 80px 0; text-align: center; }
+.cta h2 { margin-bottom: 24px; font-size: 2rem; }
+.cta form { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.cta input { padding: 12px 16px; border-radius: 8px; border: none; min-width: 260px; font-size: 1rem; }
